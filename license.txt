@@ -62,3 +62,4 @@ active_lock_bao
 4.0.32:active_lock_bao
 4.1.0:active_lock_bao
 4.1.1:active_lock_bao
+4.1.2:active_lock_bao
