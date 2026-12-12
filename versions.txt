@@ -1,2 +1,2 @@
-ver : "4.2.5"
+ver : "4.2.6"
 boot:"active"
