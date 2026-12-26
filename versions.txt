@@ -1,2 +1,2 @@
-ver : "4.2.19"
+ver : "4.2.20"
 boot:"active"
